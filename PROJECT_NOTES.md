@@ -1,0 +1,1 @@
+See README.md for setup, prototype limitations and manual verification. Capture real screenshots of the revised app for your submission; the supplied PDF is the original reference, not updated evidence.
